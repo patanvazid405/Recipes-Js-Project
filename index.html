@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Finder App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Recipe Finder App</h1>
+    <p class="sub-text">Browse by category, then click a recipe to view full details.</p>
+
+    <form id="searchForm" class="search-box">
+      <input id="searchInput" type="text" placeholder="Search recipe (e.g. pasta)" required>
+      <button type="submit">Search</button>
+    </form>
+
+    <p id="message" class="message"></p>
+    <div id="categories" class="categories"></div>
+
+    <div class="layout">
+      <div id="results" class="results"></div>
+      <aside id="details" class="details">
+        <h2>Recipe Details</h2>
+        <p class="small-text">Click any recipe card to see details.</p>
+      </aside>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
